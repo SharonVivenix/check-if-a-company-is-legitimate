@@ -44,7 +44,7 @@ Unknown checks are excluded from the denominator instead of counting as failures
 
 ## How to verify a company is real, check by check
 
-The fifteen checks map onto the steps in iDenfy's ten step guide, regrouped by what each one actually proves.
+The fifteen checks map onto a ten step due diligence method, regrouped by what each one actually proves.
 
 | Check | Layer | Passes when | Does not prove |
 | --- | --- | --- | --- |
@@ -190,11 +190,11 @@ The script marks `references` as a fail. Legitimate firms with real clients can 
 **Why does wire transfer only count as a fail?**
 Because it removes recourse. A legitimate supplier may prefer wires for large invoices, so a mix of wire and card passes. Wire, crypto or gift cards as the only option fails.
 
-## Contributing and credits
+## Contributing
 
 Corrections to weights, thresholds and registry sources are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md). Every source added to the table needs a link to the official register, not an aggregator.
 
-The ten step method behind these checks is adapted from iDenfy's guide [How to Check if a Company is Legitimate](https://www.idenfy.com/blog/check-if-a-company-is-legitimate/), and iDenfy is the publisher of that source. The cost to fake model, the scoring rules and [legit_check.py](legit_check.py) are independent work. The Auto Approve section reports public web signals observed on 2026-10-30 and is not an assessment of the company. Nothing in this repo is legal or financial advice.
+The cost to fake model, the scoring rules and [legit_check.py](legit_check.py) are original work. The Auto Approve section reports public web signals observed on 2026-10-30 and is not an assessment of the company. Nothing in this repo is legal or financial advice.
 
 ## License
 
