@@ -199,3 +199,9 @@ The cost to fake model, the scoring rules and [legit_check.py](legit_check.py) a
 ## License
 
 MIT. See [LICENSE](LICENSE).
+
+## Related repositories
+
+- [know-your-business-kyb](https://github.com/SharonVivenix/know-your-business-kyb): Know your business KYB as code: UBO ownership graph resolution, CRN/EIN/LEI checks and risk tiering in stdlib Python.
+- [arbitrage-sports-betting](https://github.com/SharonVivenix/arbitrage-sports-betting): Arbitrage sports betting as code: an arbitrage betting calculator, an odds feed scanner and an operator side arber flagger in Python.
+- [biggest-money-laundering-cases](https://github.com/SharonVivenix/biggest-money-laundering-cases): Biggest money laundering cases as postmortems, each turned into a runnable transaction monitoring rule with a coverage check.
