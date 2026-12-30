@@ -64,7 +64,7 @@ The fifteen checks map onto a ten step due diligence method, regrouped by what e
 | `payment_rails` | payment | At least one reversible rail such as card, PayPal or invoice terms | Honesty, only recourse |
 | `pressure` | payment | No urgency wording such as act now or limited time in the offer | Much, it only flags a sales tactic |
 
-A note on `domain_age`: RDAP measures the domain, not the business. Aged domains are bought and resold all the time, which is why it sits at medium and not high. Cross check it against the incorporation date. A company incorporated in 2026 operating on a domain registered in 2009 has a story worth hearing.
+A note on `domain_age`: RDAP measures the domain, not the business. Aged domains are bought and resold all the time, which is why it sits at medium and not high. Cross check it against the incorporation date. A company incorporated in 2027 operating on a domain registered in 2009 has a story worth hearing.
 
 ## Quick start
 
